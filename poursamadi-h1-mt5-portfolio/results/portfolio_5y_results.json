@@ -1,0 +1,644 @@
+{
+  "0.75%": {
+    "T1_RawECN": {
+      "5Y": {
+        "final_balance": 1520.05,
+        "total_return_pct": 52.01,
+        "cagr_pct": 8.74,
+        "max_dd_pct": 29.42,
+        "calmar": 0.3,
+        "trades": 802,
+        "win_rate_pct": 32.2,
+        "profit_factor": 1.1,
+        "daily_halts": 0,
+        "avg_monthly_corr": 0.017,
+        "strat_pnl": {
+          "U18": 189.63,
+          "U07": 133.08,
+          "U12": 86.43,
+          "U04": 62.0,
+          "U08": 48.91
+        },
+        "strat_trades": {
+          "U18": 156,
+          "U07": 114,
+          "U12": 151,
+          "U04": 226,
+          "U08": 155
+        }
+      },
+      "IS_3Y": {
+        "final_balance": 1147.56,
+        "total_return_pct": 14.76,
+        "cagr_pct": 4.69,
+        "max_dd_pct": 26.7,
+        "calmar": 0.18,
+        "trades": 500,
+        "win_rate_pct": 31.4,
+        "profit_factor": 1.05,
+        "daily_halts": 0,
+        "avg_monthly_corr": -0.031,
+        "strat_pnl": {
+          "U18": 193.61,
+          "U07": 160.59,
+          "U12": -11.81,
+          "U04": -34.87,
+          "U08": -159.96
+        },
+        "strat_trades": {
+          "U18": 76,
+          "U07": 70,
+          "U12": 108,
+          "U04": 142,
+          "U08": 104
+        }
+      },
+      "OOS_2Y": {
+        "final_balance": 1324.6,
+        "total_return_pct": 32.46,
+        "cagr_pct": 15.1,
+        "max_dd_pct": 17.14,
+        "calmar": 0.88,
+        "trades": 302,
+        "win_rate_pct": 33.4,
+        "profit_factor": 1.2,
+        "daily_halts": 0,
+        "avg_monthly_corr": 0.108,
+        "strat_pnl": {
+          "U18": -3.47,
+          "U07": -23.97,
+          "U12": 85.61,
+          "U04": 84.41,
+          "U08": 182.02
+        },
+        "strat_trades": {
+          "U18": 80,
+          "U07": 44,
+          "U12": 43,
+          "U04": 84,
+          "U08": 51
+        }
+      },
+      "1Y": {
+        "final_balance": 1368.1,
+        "total_return_pct": 36.81,
+        "cagr_pct": 36.84,
+        "max_dd_pct": 9.49,
+        "calmar": 3.88,
+        "trades": 152,
+        "win_rate_pct": 37.5,
+        "profit_factor": 1.44,
+        "daily_halts": 0,
+        "avg_monthly_corr": 0.11,
+        "strat_pnl": {
+          "U18": 113.8,
+          "U07": 41.3,
+          "U12": 51.79,
+          "U04": 65.77,
+          "U08": 95.43
+        },
+        "strat_trades": {
+          "U18": 39,
+          "U07": 22,
+          "U12": 15,
+          "U04": 43,
+          "U08": 33
+        }
+      }
+    },
+    "T2_StdRetail": {
+      "5Y": {
+        "final_balance": 1007.64,
+        "total_return_pct": 0.76,
+        "cagr_pct": 0.15,
+        "max_dd_pct": 45.21,
+        "calmar": 0.0,
+        "trades": 801,
+        "win_rate_pct": 31.3,
+        "profit_factor": 1.0,
+        "daily_halts": 0,
+        "avg_monthly_corr": 0.001,
+        "strat_pnl": {
+          "U18": 43.56,
+          "U07": 100.21,
+          "U12": -53.47,
+          "U04": -35.6,
+          "U08": -47.07
+        },
+        "strat_trades": {
+          "U18": 156,
+          "U07": 114,
+          "U12": 150,
+          "U04": 226,
+          "U08": 155
+        }
+      },
+      "IS_3Y": {
+        "final_balance": 849.45,
+        "total_return_pct": -15.05,
+        "cagr_pct": -5.29,
+        "max_dd_pct": 34.31,
+        "calmar": -0.15,
+        "trades": 500,
+        "win_rate_pct": 30.4,
+        "profit_factor": 0.95,
+        "daily_halts": 0,
+        "avg_monthly_corr": -0.036,
+        "strat_pnl": {
+          "U18": 64.23,
+          "U07": 122.81,
+          "U12": -90.35,
+          "U04": -73.56,
+          "U08": -173.67
+        },
+        "strat_trades": {
+          "U18": 76,
+          "U07": 70,
+          "U12": 108,
+          "U04": 142,
+          "U08": 104
+        }
+      },
+      "OOS_2Y": {
+        "final_balance": 1186.22,
+        "total_return_pct": 18.62,
+        "cagr_pct": 8.92,
+        "max_dd_pct": 20.21,
+        "calmar": 0.44,
+        "trades": 301,
+        "win_rate_pct": 32.9,
+        "profit_factor": 1.12,
+        "daily_halts": 0,
+        "avg_monthly_corr": 0.108,
+        "strat_pnl": {
+          "U18": -24.32,
+          "U07": -26.61,
+          "U12": 43.42,
+          "U04": 44.69,
+          "U08": 149.04
+        },
+        "strat_trades": {
+          "U18": 80,
+          "U07": 44,
+          "U12": 42,
+          "U04": 84,
+          "U08": 51
+        }
+      },
+      "1Y": {
+        "final_balance": 1305.01,
+        "total_return_pct": 30.5,
+        "cagr_pct": 30.53,
+        "max_dd_pct": 9.96,
+        "calmar": 3.06,
+        "trades": 151,
+        "win_rate_pct": 37.1,
+        "profit_factor": 1.36,
+        "daily_halts": 0,
+        "avg_monthly_corr": 0.092,
+        "strat_pnl": {
+          "U18": 105.08,
+          "U07": 40.69,
+          "U12": 21.78,
+          "U04": 61.35,
+          "U08": 76.1
+        },
+        "strat_trades": {
+          "U18": 39,
+          "U07": 22,
+          "U12": 14,
+          "U04": 43,
+          "U08": 33
+        }
+      }
+    }
+  },
+  "1.00%": {
+    "T1_RawECN": {
+      "5Y": {
+        "final_balance": 1688.12,
+        "total_return_pct": 68.81,
+        "cagr_pct": 11.04,
+        "max_dd_pct": 38.03,
+        "calmar": 0.29,
+        "trades": 800,
+        "win_rate_pct": 32.1,
+        "profit_factor": 1.1,
+        "daily_halts": 5,
+        "avg_monthly_corr": 0.019,
+        "strat_pnl": {
+          "U18": 259.22,
+          "U07": 181.21,
+          "U12": 108.45,
+          "U04": 69.9,
+          "U08": 69.34
+        },
+        "strat_trades": {
+          "U18": 156,
+          "U07": 114,
+          "U12": 150,
+          "U04": 225,
+          "U08": 155
+        }
+      },
+      "IS_3Y": {
+        "final_balance": 1164.57,
+        "total_return_pct": 16.46,
+        "cagr_pct": 5.21,
+        "max_dd_pct": 33.34,
+        "calmar": 0.16,
+        "trades": 498,
+        "win_rate_pct": 31.3,
+        "profit_factor": 1.04,
+        "daily_halts": 3,
+        "avg_monthly_corr": -0.029,
+        "strat_pnl": {
+          "U18": 252.38,
+          "U07": 219.76,
+          "U12": -30.02,
+          "U04": -59.0,
+          "U08": -218.55
+        },
+        "strat_trades": {
+          "U18": 76,
+          "U07": 70,
+          "U12": 107,
+          "U04": 141,
+          "U08": 104
+        }
+      },
+      "OOS_2Y": {
+        "final_balance": 1449.56,
+        "total_return_pct": 44.96,
+        "cagr_pct": 20.41,
+        "max_dd_pct": 22.13,
+        "calmar": 0.92,
+        "trades": 302,
+        "win_rate_pct": 33.4,
+        "profit_factor": 1.21,
+        "daily_halts": 2,
+        "avg_monthly_corr": 0.109,
+        "strat_pnl": {
+          "U18": 5.87,
+          "U07": -33.1,
+          "U12": 118.91,
+          "U04": 110.68,
+          "U08": 247.21
+        },
+        "strat_trades": {
+          "U18": 80,
+          "U07": 44,
+          "U12": 43,
+          "U04": 84,
+          "U08": 51
+        }
+      },
+      "1Y": {
+        "final_balance": 1512.56,
+        "total_return_pct": 51.26,
+        "cagr_pct": 51.31,
+        "max_dd_pct": 12.45,
+        "calmar": 4.12,
+        "trades": 152,
+        "win_rate_pct": 37.5,
+        "profit_factor": 1.44,
+        "daily_halts": 0,
+        "avg_monthly_corr": 0.108,
+        "strat_pnl": {
+          "U18": 160.7,
+          "U07": 53.69,
+          "U12": 75.52,
+          "U04": 87.96,
+          "U08": 134.7
+        },
+        "strat_trades": {
+          "U18": 39,
+          "U07": 22,
+          "U12": 15,
+          "U04": 43,
+          "U08": 33
+        }
+      }
+    },
+    "T2_StdRetail": {
+      "5Y": {
+        "final_balance": 976.82,
+        "total_return_pct": -2.32,
+        "cagr_pct": -0.47,
+        "max_dd_pct": 55.67,
+        "calmar": -0.01,
+        "trades": 799,
+        "win_rate_pct": 31.3,
+        "profit_factor": 1.0,
+        "daily_halts": 5,
+        "avg_monthly_corr": 0.001,
+        "strat_pnl": {
+          "U18": 51.32,
+          "U07": 133.44,
+          "U12": -66.2,
+          "U04": -72.9,
+          "U08": -68.84
+        },
+        "strat_trades": {
+          "U18": 156,
+          "U07": 114,
+          "U12": 149,
+          "U04": 225,
+          "U08": 155
+        }
+      },
+      "IS_3Y": {
+        "final_balance": 777.17,
+        "total_return_pct": -22.28,
+        "cagr_pct": -8.06,
+        "max_dd_pct": 43.73,
+        "calmar": -0.18,
+        "trades": 498,
+        "win_rate_pct": 30.3,
+        "profit_factor": 0.94,
+        "daily_halts": 3,
+        "avg_monthly_corr": -0.032,
+        "strat_pnl": {
+          "U18": 70.31,
+          "U07": 161.35,
+          "U12": -113.53,
+          "U04": -117.68,
+          "U08": -223.28
+        },
+        "strat_trades": {
+          "U18": 76,
+          "U07": 70,
+          "U12": 107,
+          "U04": 141,
+          "U08": 104
+        }
+      },
+      "OOS_2Y": {
+        "final_balance": 1256.9,
+        "total_return_pct": 25.69,
+        "cagr_pct": 12.12,
+        "max_dd_pct": 25.88,
+        "calmar": 0.47,
+        "trades": 301,
+        "win_rate_pct": 32.9,
+        "profit_factor": 1.12,
+        "daily_halts": 2,
+        "avg_monthly_corr": 0.105,
+        "strat_pnl": {
+          "U18": -24.44,
+          "U07": -35.91,
+          "U12": 60.91,
+          "U04": 57.62,
+          "U08": 198.71
+        },
+        "strat_trades": {
+          "U18": 80,
+          "U07": 44,
+          "U12": 42,
+          "U04": 84,
+          "U08": 51
+        }
+      },
+      "1Y": {
+        "final_balance": 1420.86,
+        "total_return_pct": 42.09,
+        "cagr_pct": 42.13,
+        "max_dd_pct": 13.06,
+        "calmar": 3.22,
+        "trades": 151,
+        "win_rate_pct": 37.1,
+        "profit_factor": 1.36,
+        "daily_halts": 0,
+        "avg_monthly_corr": 0.09,
+        "strat_pnl": {
+          "U18": 146.79,
+          "U07": 53.36,
+          "U12": 32.7,
+          "U04": 81.92,
+          "U08": 106.08
+        },
+        "strat_trades": {
+          "U18": 39,
+          "U07": 22,
+          "U12": 14,
+          "U04": 43,
+          "U08": 33
+        }
+      }
+    }
+  },
+  "1.50%": {
+    "T1_RawECN": {
+      "5Y": {
+        "final_balance": 2086.08,
+        "total_return_pct": 108.61,
+        "cagr_pct": 15.84,
+        "max_dd_pct": 50.37,
+        "calmar": 0.31,
+        "trades": 787,
+        "win_rate_pct": 32.1,
+        "profit_factor": 1.11,
+        "daily_halts": 40,
+        "avg_monthly_corr": 0.029,
+        "strat_pnl": {
+          "U18": 410.5,
+          "U07": 156.34,
+          "U12": 221.31,
+          "U04": 111.62,
+          "U08": 186.31
+        },
+        "strat_trades": {
+          "U18": 154,
+          "U07": 112,
+          "U12": 144,
+          "U04": 224,
+          "U08": 153
+        }
+      },
+      "IS_3Y": {
+        "final_balance": 1110.31,
+        "total_return_pct": 11.03,
+        "cagr_pct": 3.55,
+        "max_dd_pct": 44.58,
+        "calmar": 0.08,
+        "trades": 492,
+        "win_rate_pct": 31.1,
+        "profit_factor": 1.02,
+        "daily_halts": 26,
+        "avg_monthly_corr": -0.024,
+        "strat_pnl": {
+          "U18": 317.14,
+          "U07": 259.27,
+          "U12": -54.15,
+          "U04": -128.96,
+          "U08": -282.98
+        },
+        "strat_trades": {
+          "U18": 75,
+          "U07": 69,
+          "U12": 104,
+          "U04": 141,
+          "U08": 103
+        }
+      },
+      "OOS_2Y": {
+        "final_balance": 1878.82,
+        "total_return_pct": 87.88,
+        "cagr_pct": 37.1,
+        "max_dd_pct": 27.33,
+        "calmar": 1.36,
+        "trades": 295,
+        "win_rate_pct": 33.9,
+        "profit_factor": 1.26,
+        "daily_halts": 14,
+        "avg_monthly_corr": 0.121,
+        "strat_pnl": {
+          "U18": 84.09,
+          "U07": -92.7,
+          "U12": 248.09,
+          "U04": 216.68,
+          "U08": 422.67
+        },
+        "strat_trades": {
+          "U18": 79,
+          "U07": 43,
+          "U12": 40,
+          "U04": 83,
+          "U08": 50
+        }
+      },
+      "1Y": {
+        "final_balance": 1809.8,
+        "total_return_pct": 80.98,
+        "cagr_pct": 81.07,
+        "max_dd_pct": 19.47,
+        "calmar": 4.16,
+        "trades": 150,
+        "win_rate_pct": 37.3,
+        "profit_factor": 1.44,
+        "daily_halts": 5,
+        "avg_monthly_corr": 0.129,
+        "strat_pnl": {
+          "U18": 266.32,
+          "U07": 32.26,
+          "U12": 149.9,
+          "U04": 142.23,
+          "U08": 219.08
+        },
+        "strat_trades": {
+          "U18": 39,
+          "U07": 21,
+          "U12": 14,
+          "U04": 43,
+          "U08": 33
+        }
+      }
+    },
+    "T2_StdRetail": {
+      "5Y": {
+        "final_balance": 988.72,
+        "total_return_pct": -1.13,
+        "cagr_pct": -0.23,
+        "max_dd_pct": 69.41,
+        "calmar": -0.0,
+        "trades": 780,
+        "win_rate_pct": 31.3,
+        "profit_factor": 1.0,
+        "daily_halts": 46,
+        "avg_monthly_corr": -0.001,
+        "strat_pnl": {
+          "U18": 104.98,
+          "U07": 134.45,
+          "U12": -65.45,
+          "U04": -128.92,
+          "U08": -56.34
+        },
+        "strat_trades": {
+          "U18": 155,
+          "U07": 111,
+          "U12": 143,
+          "U04": 218,
+          "U08": 153
+        }
+      },
+      "IS_3Y": {
+        "final_balance": 639.59,
+        "total_return_pct": -36.04,
+        "cagr_pct": -13.84,
+        "max_dd_pct": 60.31,
+        "calmar": -0.23,
+        "trades": 487,
+        "win_rate_pct": 30.0,
+        "profit_factor": 0.93,
+        "daily_halts": 32,
+        "avg_monthly_corr": -0.029,
+        "strat_pnl": {
+          "U18": 87.59,
+          "U07": 189.34,
+          "U12": -156.71,
+          "U04": -216.38,
+          "U08": -264.26
+        },
+        "strat_trades": {
+          "U18": 76,
+          "U07": 68,
+          "U12": 104,
+          "U04": 136,
+          "U08": 103
+        }
+      },
+      "OOS_2Y": {
+        "final_balance": 1544.82,
+        "total_return_pct": 54.48,
+        "cagr_pct": 24.31,
+        "max_dd_pct": 31.82,
+        "calmar": 0.76,
+        "trades": 294,
+        "win_rate_pct": 33.3,
+        "profit_factor": 1.18,
+        "daily_halts": 14,
+        "avg_monthly_corr": 0.111,
+        "strat_pnl": {
+          "U18": 27.06,
+          "U07": -85.82,
+          "U12": 142.63,
+          "U04": 135.97,
+          "U08": 324.99
+        },
+        "strat_trades": {
+          "U18": 79,
+          "U07": 43,
+          "U12": 39,
+          "U04": 83,
+          "U08": 50
+        }
+      },
+      "1Y": {
+        "final_balance": 1654.02,
+        "total_return_pct": 65.4,
+        "cagr_pct": 65.47,
+        "max_dd_pct": 20.02,
+        "calmar": 3.27,
+        "trades": 149,
+        "win_rate_pct": 36.9,
+        "profit_factor": 1.37,
+        "daily_halts": 5,
+        "avg_monthly_corr": 0.112,
+        "strat_pnl": {
+          "U18": 239.75,
+          "U07": 35.82,
+          "U12": 79.43,
+          "U04": 134.59,
+          "U08": 164.43
+        },
+        "strat_trades": {
+          "U18": 39,
+          "U07": 21,
+          "U12": 13,
+          "U04": 43,
+          "U08": 33
+        }
+      }
+    }
+  }
+}

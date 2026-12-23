@@ -1,0 +1,1439 @@
+{
+  "data_audit": {
+    "XAUUSD_M5_5y.csv": {
+      "rows": 345577,
+      "nans": 0,
+      "dups": 0,
+      "start": "2021-12-23 00:00:00+00:00",
+      "end": "2026-12-22 23:55:00+00:00"
+    },
+    "BTCUSD_M15_5y.csv": {
+      "rows": 175224,
+      "nans": 0,
+      "dups": 0,
+      "start": "2021-12-23 00:00:00+00:00",
+      "end": "2026-12-22 23:45:00+00:00"
+    },
+    "EURUSD_M5_5y.csv": {
+      "rows": 364021,
+      "nans": 0,
+      "dups": 0,
+      "start": "2021-12-23 00:00:00+00:00",
+      "end": "2026-12-22 23:55:00+00:00"
+    },
+    "ETHUSD_M15_5y.csv": {
+      "rows": 175223,
+      "nans": 0,
+      "dups": 0,
+      "start": "2021-12-23 00:00:00+00:00",
+      "end": "2026-12-22 23:45:00+00:00"
+    },
+    "XAUUSD_M15_5y.csv": {
+      "rows": 115201,
+      "nans": 0,
+      "dups": 0,
+      "start": "2021-12-23 00:00:00+00:00",
+      "end": "2026-12-22 23:45:00+00:00"
+    },
+    "GBPUSD_M5_5y.csv": {
+      "rows": 363747,
+      "nans": 0,
+      "dups": 0,
+      "start": "2021-12-23 00:00:00+00:00",
+      "end": "2026-12-22 23:55:00+00:00"
+    },
+    "BTCUSD_H1_5y.csv": {
+      "rows": 43814,
+      "nans": 0,
+      "dups": 0,
+      "start": "2021-12-23 00:00:00+00:00",
+      "end": "2026-12-22 23:00:00+00:00"
+    },
+    "USDJPY_M15_5y.csv": {
+      "rows": 121288,
+      "nans": 0,
+      "dups": 0,
+      "start": "2021-12-23 00:00:00+00:00",
+      "end": "2026-12-22 23:45:00+00:00"
+    },
+    "SOLUSD_M15_5y.csv": {
+      "rows": 175219,
+      "nans": 0,
+      "dups": 0,
+      "start": "2021-12-23 00:00:00+00:00",
+      "end": "2026-12-22 23:45:00+00:00"
+    }
+  },
+  "results": [
+    {
+      "code": "Strat01",
+      "name": "SP2L + P-Gap",
+      "symbol": "XAUUSD",
+      "tf": "M5",
+      "window_label": "12:30\u201316:30 (flat 20:55)",
+      "rr": "1:2.0",
+      "modes": {
+        "Original": {
+          "3M": {
+            "final_balance": 930.95,
+            "return_pct": -6.9,
+            "max_dd_pct": 17.81,
+            "trades": 52,
+            "win_rate_pct": 32.7,
+            "profit_factor": 0.89,
+            "expectancy_r": -0.063,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 1030.07,
+            "return_pct": 3.01,
+            "max_dd_pct": 22.36,
+            "trades": 209,
+            "win_rate_pct": 34.9,
+            "profit_factor": 1.01,
+            "expectancy_r": 0.032,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 347.82,
+            "return_pct": -65.22,
+            "max_dd_pct": 72.61,
+            "trades": 627,
+            "win_rate_pct": 31.3,
+            "profit_factor": 0.81,
+            "expectancy_r": -0.07,
+            "daily_halts": 3
+          },
+          "5Y": {
+            "final_balance": 178.82,
+            "return_pct": -82.12,
+            "max_dd_pct": 85.92,
+            "trades": 984,
+            "win_rate_pct": 31.4,
+            "profit_factor": 0.82,
+            "expectancy_r": -0.075,
+            "daily_halts": 5
+          }
+        },
+        "Reverse": {
+          "3M": {
+            "final_balance": 845.64,
+            "return_pct": -15.44,
+            "max_dd_pct": 28.32,
+            "trades": 51,
+            "win_rate_pct": 29.4,
+            "profit_factor": 0.76,
+            "expectancy_r": -0.118,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 649.18,
+            "return_pct": -35.08,
+            "max_dd_pct": 40.91,
+            "trades": 199,
+            "win_rate_pct": 30.2,
+            "profit_factor": 0.82,
+            "expectancy_r": -0.105,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 577.14,
+            "return_pct": -42.29,
+            "max_dd_pct": 68.2,
+            "trades": 635,
+            "win_rate_pct": 33.2,
+            "profit_factor": 0.95,
+            "expectancy_r": -0.013,
+            "daily_halts": 0
+          },
+          "5Y": {
+            "final_balance": 334.19,
+            "return_pct": -66.58,
+            "max_dd_pct": 71.67,
+            "trades": 983,
+            "win_rate_pct": 32.0,
+            "profit_factor": 0.92,
+            "expectancy_r": -0.047,
+            "daily_halts": 0
+          }
+        },
+        "Hybrid": {
+          "3M": {
+            "final_balance": 795.83,
+            "return_pct": -20.42,
+            "max_dd_pct": 24.23,
+            "trades": 80,
+            "win_rate_pct": 27.5,
+            "profit_factor": 0.74,
+            "expectancy_r": -0.223,
+            "daily_halts": 6
+          },
+          "1Y": {
+            "final_balance": 681.92,
+            "return_pct": -31.81,
+            "max_dd_pct": 32.49,
+            "trades": 321,
+            "win_rate_pct": 32.1,
+            "profit_factor": 0.89,
+            "expectancy_r": -0.063,
+            "daily_halts": 12
+          },
+          "3Y": {
+            "final_balance": 170.33,
+            "return_pct": -82.97,
+            "max_dd_pct": 82.98,
+            "trades": 944,
+            "win_rate_pct": 30.3,
+            "profit_factor": 0.79,
+            "expectancy_r": -0.108,
+            "daily_halts": 38
+          },
+          "5Y": {
+            "final_balance": 77.14,
+            "return_pct": -92.29,
+            "max_dd_pct": 92.29,
+            "trades": 1468,
+            "win_rate_pct": 30.9,
+            "profit_factor": 0.82,
+            "expectancy_r": -0.1,
+            "daily_halts": 72
+          }
+        }
+      },
+      "best_mode_1y": "Original"
+    },
+    {
+      "code": "Strat02",
+      "name": "MicroMap E2 (H2/L2)",
+      "symbol": "BTCUSD",
+      "tf": "M15",
+      "window_label": "13:00\u201320:00 (24/7)",
+      "rr": "1:3.0 (HC 1:2)",
+      "modes": {
+        "Original": {
+          "3M": {
+            "final_balance": 853.83,
+            "return_pct": -14.62,
+            "max_dd_pct": 17.0,
+            "trades": 22,
+            "win_rate_pct": 18.2,
+            "profit_factor": 0.54,
+            "expectancy_r": -0.364,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 623.87,
+            "return_pct": -37.61,
+            "max_dd_pct": 43.1,
+            "trades": 85,
+            "win_rate_pct": 23.5,
+            "profit_factor": 0.63,
+            "expectancy_r": -0.271,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 476.08,
+            "return_pct": -52.39,
+            "max_dd_pct": 66.19,
+            "trades": 233,
+            "win_rate_pct": 29.2,
+            "profit_factor": 0.8,
+            "expectancy_r": -0.133,
+            "daily_halts": 0
+          },
+          "5Y": {
+            "final_balance": 252.63,
+            "return_pct": -74.74,
+            "max_dd_pct": 77.96,
+            "trades": 390,
+            "win_rate_pct": 28.5,
+            "profit_factor": 0.75,
+            "expectancy_r": -0.153,
+            "daily_halts": 0
+          }
+        },
+        "Reverse": {
+          "3M": {
+            "final_balance": 1178.7,
+            "return_pct": 17.87,
+            "max_dd_pct": 8.13,
+            "trades": 22,
+            "win_rate_pct": 54.5,
+            "profit_factor": 1.85,
+            "expectancy_r": 0.455,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 1298.5,
+            "return_pct": 29.85,
+            "max_dd_pct": 15.86,
+            "trades": 85,
+            "win_rate_pct": 42.4,
+            "profit_factor": 1.27,
+            "expectancy_r": 0.2,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 706.67,
+            "return_pct": -29.33,
+            "max_dd_pct": 57.11,
+            "trades": 233,
+            "win_rate_pct": 33.9,
+            "profit_factor": 0.86,
+            "expectancy_r": -0.045,
+            "daily_halts": 0
+          },
+          "5Y": {
+            "final_balance": 1163.65,
+            "return_pct": 16.36,
+            "max_dd_pct": 57.71,
+            "trades": 392,
+            "win_rate_pct": 36.0,
+            "profit_factor": 1.03,
+            "expectancy_r": 0.045,
+            "daily_halts": 0
+          }
+        },
+        "Hybrid": {
+          "3M": {
+            "final_balance": 877.72,
+            "return_pct": -12.23,
+            "max_dd_pct": 22.88,
+            "trades": 39,
+            "win_rate_pct": 20.5,
+            "profit_factor": 0.7,
+            "expectancy_r": -0.234,
+            "daily_halts": 1
+          },
+          "1Y": {
+            "final_balance": 562.11,
+            "return_pct": -43.79,
+            "max_dd_pct": 52.96,
+            "trades": 151,
+            "win_rate_pct": 21.9,
+            "profit_factor": 0.67,
+            "expectancy_r": -0.248,
+            "daily_halts": 4
+          },
+          "3Y": {
+            "final_balance": 331.27,
+            "return_pct": -66.87,
+            "max_dd_pct": 79.89,
+            "trades": 403,
+            "win_rate_pct": 24.6,
+            "profit_factor": 0.8,
+            "expectancy_r": -0.185,
+            "daily_halts": 13
+          },
+          "5Y": {
+            "final_balance": 237.94,
+            "return_pct": -76.21,
+            "max_dd_pct": 82.13,
+            "trades": 675,
+            "win_rate_pct": 26.2,
+            "profit_factor": 0.84,
+            "expectancy_r": -0.116,
+            "daily_halts": 19
+          }
+        }
+      },
+      "best_mode_1y": "Reverse"
+    },
+    {
+      "code": "Strat03",
+      "name": "Pro BTB",
+      "symbol": "EURUSD",
+      "tf": "M5",
+      "window_label": "07:00\u201315:00 (flat 20:55)",
+      "rr": "1:2.0",
+      "modes": {
+        "Original": {
+          "3M": {
+            "final_balance": 1740.02,
+            "return_pct": 74.0,
+            "max_dd_pct": 18.88,
+            "trades": 155,
+            "win_rate_pct": 39.4,
+            "profit_factor": 1.32,
+            "expectancy_r": 0.181,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 1852.13,
+            "return_pct": 85.21,
+            "max_dd_pct": 35.55,
+            "trades": 554,
+            "win_rate_pct": 35.6,
+            "profit_factor": 1.13,
+            "expectancy_r": 0.064,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 2904.27,
+            "return_pct": 190.43,
+            "max_dd_pct": 54.83,
+            "trades": 1787,
+            "win_rate_pct": 35.3,
+            "profit_factor": 1.08,
+            "expectancy_r": 0.052,
+            "daily_halts": 0
+          },
+          "5Y": {
+            "final_balance": 2493.24,
+            "return_pct": 149.32,
+            "max_dd_pct": 66.21,
+            "trades": 2891,
+            "win_rate_pct": 35.0,
+            "profit_factor": 1.04,
+            "expectancy_r": 0.041,
+            "daily_halts": 1
+          }
+        },
+        "Reverse": {
+          "3M": {
+            "final_balance": 784.98,
+            "return_pct": -21.5,
+            "max_dd_pct": 24.6,
+            "trades": 133,
+            "win_rate_pct": 28.6,
+            "profit_factor": 0.85,
+            "expectancy_r": -0.151,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 641.28,
+            "return_pct": -35.87,
+            "max_dd_pct": 50.27,
+            "trades": 540,
+            "win_rate_pct": 32.8,
+            "profit_factor": 0.94,
+            "expectancy_r": -0.027,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 292.9,
+            "return_pct": -70.71,
+            "max_dd_pct": 75.87,
+            "trades": 1686,
+            "win_rate_pct": 33.2,
+            "profit_factor": 0.95,
+            "expectancy_r": -0.019,
+            "daily_halts": 0
+          },
+          "5Y": {
+            "final_balance": 47.34,
+            "return_pct": -95.27,
+            "max_dd_pct": 97.03,
+            "trades": 2706,
+            "win_rate_pct": 32.5,
+            "profit_factor": 0.88,
+            "expectancy_r": -0.035,
+            "daily_halts": 6
+          }
+        },
+        "Hybrid": {
+          "3M": {
+            "final_balance": 1430.12,
+            "return_pct": 43.01,
+            "max_dd_pct": 24.54,
+            "trades": 224,
+            "win_rate_pct": 38.8,
+            "profit_factor": 1.15,
+            "expectancy_r": 0.151,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 1324.28,
+            "return_pct": 32.43,
+            "max_dd_pct": 40.6,
+            "trades": 812,
+            "win_rate_pct": 34.7,
+            "profit_factor": 1.05,
+            "expectancy_r": 0.028,
+            "daily_halts": 2
+          },
+          "3Y": {
+            "final_balance": 1557.84,
+            "return_pct": 55.78,
+            "max_dd_pct": 62.39,
+            "trades": 2538,
+            "win_rate_pct": 34.8,
+            "profit_factor": 1.02,
+            "expectancy_r": 0.031,
+            "daily_halts": 8
+          },
+          "5Y": {
+            "final_balance": 1296.13,
+            "return_pct": 29.61,
+            "max_dd_pct": 70.64,
+            "trades": 4177,
+            "win_rate_pct": 34.5,
+            "profit_factor": 1.01,
+            "expectancy_r": 0.021,
+            "daily_halts": 23
+          }
+        }
+      },
+      "best_mode_1y": "Original"
+    },
+    {
+      "code": "Strat04",
+      "name": "SP2L + P-Gap",
+      "symbol": "ETHUSD",
+      "tf": "M15",
+      "window_label": "13:00\u201321:00 (24/7)",
+      "rr": "1:2.5",
+      "modes": {
+        "Original": {
+          "3M": {
+            "final_balance": 894.94,
+            "return_pct": -10.51,
+            "max_dd_pct": 19.09,
+            "trades": 35,
+            "win_rate_pct": 25.7,
+            "profit_factor": 0.79,
+            "expectancy_r": -0.1,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 859.93,
+            "return_pct": -14.01,
+            "max_dd_pct": 27.41,
+            "trades": 160,
+            "win_rate_pct": 27.5,
+            "profit_factor": 0.93,
+            "expectancy_r": -0.037,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 429.89,
+            "return_pct": -57.01,
+            "max_dd_pct": 64.51,
+            "trades": 478,
+            "win_rate_pct": 26.6,
+            "profit_factor": 0.87,
+            "expectancy_r": -0.07,
+            "daily_halts": 1
+          },
+          "5Y": {
+            "final_balance": 97.36,
+            "return_pct": -90.26,
+            "max_dd_pct": 91.29,
+            "trades": 789,
+            "win_rate_pct": 24.8,
+            "profit_factor": 0.73,
+            "expectancy_r": -0.131,
+            "daily_halts": 2
+          }
+        },
+        "Reverse": {
+          "3M": {
+            "final_balance": 1073.53,
+            "return_pct": 7.35,
+            "max_dd_pct": 17.55,
+            "trades": 37,
+            "win_rate_pct": 35.1,
+            "profit_factor": 1.16,
+            "expectancy_r": 0.23,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 796.17,
+            "return_pct": -20.38,
+            "max_dd_pct": 39.32,
+            "trades": 158,
+            "win_rate_pct": 27.2,
+            "profit_factor": 0.89,
+            "expectancy_r": -0.047,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 287.67,
+            "return_pct": -71.23,
+            "max_dd_pct": 75.61,
+            "trades": 478,
+            "win_rate_pct": 25.3,
+            "profit_factor": 0.79,
+            "expectancy_r": -0.114,
+            "daily_halts": 0
+          },
+          "5Y": {
+            "final_balance": 258.32,
+            "return_pct": -74.17,
+            "max_dd_pct": 83.04,
+            "trades": 784,
+            "win_rate_pct": 26.5,
+            "profit_factor": 0.9,
+            "expectancy_r": -0.071,
+            "daily_halts": 0
+          }
+        },
+        "Hybrid": {
+          "3M": {
+            "final_balance": 815.26,
+            "return_pct": -18.47,
+            "max_dd_pct": 26.81,
+            "trades": 59,
+            "win_rate_pct": 22.0,
+            "profit_factor": 0.71,
+            "expectancy_r": -0.236,
+            "daily_halts": 4
+          },
+          "1Y": {
+            "final_balance": 635.4,
+            "return_pct": -36.46,
+            "max_dd_pct": 48.14,
+            "trades": 256,
+            "win_rate_pct": 24.6,
+            "profit_factor": 0.86,
+            "expectancy_r": -0.144,
+            "daily_halts": 9
+          },
+          "3Y": {
+            "final_balance": 222.22,
+            "return_pct": -77.78,
+            "max_dd_pct": 81.55,
+            "trades": 748,
+            "win_rate_pct": 24.9,
+            "profit_factor": 0.83,
+            "expectancy_r": -0.135,
+            "daily_halts": 32
+          },
+          "5Y": {
+            "final_balance": 48.16,
+            "return_pct": -95.18,
+            "max_dd_pct": 95.46,
+            "trades": 1196,
+            "win_rate_pct": 24.2,
+            "profit_factor": 0.74,
+            "expectancy_r": -0.155,
+            "daily_halts": 41
+          }
+        }
+      },
+      "best_mode_1y": "Original"
+    },
+    {
+      "code": "Strat05",
+      "name": "E-Gap Reversal",
+      "symbol": "XAUUSD",
+      "tf": "M15",
+      "window_label": "13:30\u201317:30 (flat 20:55)",
+      "rr": "1:2.5",
+      "modes": {
+        "Original": {
+          "3M": {
+            "final_balance": 1110.99,
+            "return_pct": 11.1,
+            "max_dd_pct": 3.23,
+            "trades": 10,
+            "win_rate_pct": 60.0,
+            "profit_factor": 3.41,
+            "expectancy_r": 0.539,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 1381.3,
+            "return_pct": 38.13,
+            "max_dd_pct": 11.59,
+            "trades": 52,
+            "win_rate_pct": 51.9,
+            "profit_factor": 1.9,
+            "expectancy_r": 0.36,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 1025.67,
+            "return_pct": 2.57,
+            "max_dd_pct": 34.72,
+            "trades": 118,
+            "win_rate_pct": 41.5,
+            "profit_factor": 1.03,
+            "expectancy_r": 0.039,
+            "daily_halts": 0
+          },
+          "5Y": {
+            "final_balance": 741.9,
+            "return_pct": -25.81,
+            "max_dd_pct": 49.57,
+            "trades": 199,
+            "win_rate_pct": 37.7,
+            "profit_factor": 0.83,
+            "expectancy_r": -0.053,
+            "daily_halts": 0
+          }
+        },
+        "Reverse": {
+          "3M": {
+            "final_balance": 897.07,
+            "return_pct": -10.29,
+            "max_dd_pct": 10.29,
+            "trades": 10,
+            "win_rate_pct": 30.0,
+            "profit_factor": 0.23,
+            "expectancy_r": -0.534,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 896.02,
+            "return_pct": -10.4,
+            "max_dd_pct": 21.89,
+            "trades": 50,
+            "win_rate_pct": 38.0,
+            "profit_factor": 0.81,
+            "expectancy_r": -0.097,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 1395.65,
+            "return_pct": 39.57,
+            "max_dd_pct": 21.89,
+            "trades": 116,
+            "win_rate_pct": 48.3,
+            "profit_factor": 1.28,
+            "expectancy_r": 0.159,
+            "daily_halts": 0
+          },
+          "5Y": {
+            "final_balance": 2310.99,
+            "return_pct": 131.1,
+            "max_dd_pct": 21.89,
+            "trades": 197,
+            "win_rate_pct": 49.2,
+            "profit_factor": 1.41,
+            "expectancy_r": 0.236,
+            "daily_halts": 0
+          }
+        },
+        "Hybrid": {
+          "3M": {
+            "final_balance": 1102.74,
+            "return_pct": 10.27,
+            "max_dd_pct": 3.66,
+            "trades": 12,
+            "win_rate_pct": 58.3,
+            "profit_factor": 2.86,
+            "expectancy_r": 0.382,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 1324.52,
+            "return_pct": 32.45,
+            "max_dd_pct": 12.78,
+            "trades": 66,
+            "win_rate_pct": 48.5,
+            "profit_factor": 1.64,
+            "expectancy_r": 0.218,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 993.94,
+            "return_pct": -0.61,
+            "max_dd_pct": 30.09,
+            "trades": 167,
+            "win_rate_pct": 41.9,
+            "profit_factor": 0.99,
+            "expectancy_r": 0.01,
+            "daily_halts": 1
+          },
+          "5Y": {
+            "final_balance": 849.31,
+            "return_pct": -15.07,
+            "max_dd_pct": 39.77,
+            "trades": 290,
+            "win_rate_pct": 42.1,
+            "profit_factor": 0.92,
+            "expectancy_r": 0.017,
+            "daily_halts": 2
+          }
+        }
+      },
+      "best_mode_1y": "Original"
+    },
+    {
+      "code": "Strat06",
+      "name": "MicroMap Inside Bar",
+      "symbol": "GBPUSD",
+      "tf": "M5",
+      "window_label": "07:00\u201311:00 (flat 20:55)",
+      "rr": "1:3.0 (HC 1:2)",
+      "modes": {
+        "Original": {
+          "3M": {
+            "final_balance": 682.6,
+            "return_pct": -31.74,
+            "max_dd_pct": 31.74,
+            "trades": 43,
+            "win_rate_pct": 20.9,
+            "profit_factor": 0.4,
+            "expectancy_r": -0.407,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 380.33,
+            "return_pct": -61.97,
+            "max_dd_pct": 61.97,
+            "trades": 185,
+            "win_rate_pct": 26.5,
+            "profit_factor": 0.63,
+            "expectancy_r": -0.257,
+            "daily_halts": 1
+          },
+          "3Y": {
+            "final_balance": 200.89,
+            "return_pct": -79.91,
+            "max_dd_pct": 79.91,
+            "trades": 505,
+            "win_rate_pct": 29.1,
+            "profit_factor": 0.79,
+            "expectancy_r": -0.144,
+            "daily_halts": 2
+          },
+          "5Y": {
+            "final_balance": 246.51,
+            "return_pct": -75.35,
+            "max_dd_pct": 83.2,
+            "trades": 862,
+            "win_rate_pct": 31.1,
+            "profit_factor": 0.92,
+            "expectancy_r": -0.075,
+            "daily_halts": 3
+          }
+        },
+        "Reverse": {
+          "3M": {
+            "final_balance": 828.43,
+            "return_pct": -17.16,
+            "max_dd_pct": 22.86,
+            "trades": 39,
+            "win_rate_pct": 25.6,
+            "profit_factor": 0.65,
+            "expectancy_r": -0.256,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 1239.36,
+            "return_pct": 23.94,
+            "max_dd_pct": 32.71,
+            "trades": 184,
+            "win_rate_pct": 34.2,
+            "profit_factor": 1.09,
+            "expectancy_r": 0.068,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 507.0,
+            "return_pct": -49.3,
+            "max_dd_pct": 65.71,
+            "trades": 511,
+            "win_rate_pct": 32.3,
+            "profit_factor": 0.88,
+            "expectancy_r": -0.042,
+            "daily_halts": 0
+          },
+          "5Y": {
+            "final_balance": 440.46,
+            "return_pct": -55.95,
+            "max_dd_pct": 77.21,
+            "trades": 875,
+            "win_rate_pct": 33.1,
+            "profit_factor": 0.93,
+            "expectancy_r": -0.019,
+            "daily_halts": 0
+          }
+        },
+        "Hybrid": {
+          "3M": {
+            "final_balance": 622.65,
+            "return_pct": -37.74,
+            "max_dd_pct": 37.8,
+            "trades": 71,
+            "win_rate_pct": 16.9,
+            "profit_factor": 0.42,
+            "expectancy_r": -0.436,
+            "daily_halts": 4
+          },
+          "1Y": {
+            "final_balance": 383.13,
+            "return_pct": -61.69,
+            "max_dd_pct": 61.76,
+            "trades": 304,
+            "win_rate_pct": 25.7,
+            "profit_factor": 0.73,
+            "expectancy_r": -0.14,
+            "daily_halts": 8
+          },
+          "3Y": {
+            "final_balance": 125.28,
+            "return_pct": -87.47,
+            "max_dd_pct": 87.51,
+            "trades": 796,
+            "win_rate_pct": 25.6,
+            "profit_factor": 0.77,
+            "expectancy_r": -0.141,
+            "daily_halts": 31
+          },
+          "5Y": {
+            "final_balance": 127.94,
+            "return_pct": -87.21,
+            "max_dd_pct": 91.53,
+            "trades": 1353,
+            "win_rate_pct": 27.6,
+            "profit_factor": 0.91,
+            "expectancy_r": -0.077,
+            "daily_halts": 58
+          }
+        }
+      },
+      "best_mode_1y": "Reverse"
+    },
+    {
+      "code": "Strat07",
+      "name": "Pro BTB Macro",
+      "symbol": "BTCUSD",
+      "tf": "H1",
+      "window_label": "00:00\u201323:59 (24/7)",
+      "rr": "1:2.5",
+      "modes": {
+        "Original": {
+          "3M": {
+            "final_balance": 1272.41,
+            "return_pct": 27.24,
+            "max_dd_pct": 9.77,
+            "trades": 35,
+            "win_rate_pct": 37.1,
+            "profit_factor": 1.59,
+            "expectancy_r": 0.3,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 1207.94,
+            "return_pct": 20.79,
+            "max_dd_pct": 26.6,
+            "trades": 157,
+            "win_rate_pct": 30.6,
+            "profit_factor": 1.1,
+            "expectancy_r": 0.07,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 1280.3,
+            "return_pct": 28.03,
+            "max_dd_pct": 45.26,
+            "trades": 420,
+            "win_rate_pct": 30.2,
+            "profit_factor": 1.06,
+            "expectancy_r": 0.058,
+            "daily_halts": 0
+          },
+          "5Y": {
+            "final_balance": 610.72,
+            "return_pct": -38.93,
+            "max_dd_pct": 73.87,
+            "trades": 710,
+            "win_rate_pct": 28.2,
+            "profit_factor": 0.92,
+            "expectancy_r": -0.014,
+            "daily_halts": 0
+          }
+        },
+        "Reverse": {
+          "3M": {
+            "final_balance": 981.69,
+            "return_pct": -1.83,
+            "max_dd_pct": 20.2,
+            "trades": 32,
+            "win_rate_pct": 28.1,
+            "profit_factor": 0.96,
+            "expectancy_r": -0.016,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 927.44,
+            "return_pct": -7.26,
+            "max_dd_pct": 24.6,
+            "trades": 153,
+            "win_rate_pct": 28.1,
+            "profit_factor": 0.96,
+            "expectancy_r": -0.016,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 904.26,
+            "return_pct": -9.57,
+            "max_dd_pct": 52.12,
+            "trades": 448,
+            "win_rate_pct": 28.6,
+            "profit_factor": 0.99,
+            "expectancy_r": -0.0,
+            "daily_halts": 0
+          },
+          "5Y": {
+            "final_balance": 780.94,
+            "return_pct": -21.91,
+            "max_dd_pct": 51.59,
+            "trades": 744,
+            "win_rate_pct": 28.9,
+            "profit_factor": 0.98,
+            "expectancy_r": 0.011,
+            "daily_halts": 0
+          }
+        },
+        "Hybrid": {
+          "3M": {
+            "final_balance": 1155.72,
+            "return_pct": 15.57,
+            "max_dd_pct": 14.2,
+            "trades": 48,
+            "win_rate_pct": 33.3,
+            "profit_factor": 1.28,
+            "expectancy_r": 0.167,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 1593.42,
+            "return_pct": 59.34,
+            "max_dd_pct": 25.03,
+            "trades": 202,
+            "win_rate_pct": 32.7,
+            "profit_factor": 1.2,
+            "expectancy_r": 0.144,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 1481.7,
+            "return_pct": 48.17,
+            "max_dd_pct": 50.59,
+            "trades": 577,
+            "win_rate_pct": 30.3,
+            "profit_factor": 1.09,
+            "expectancy_r": 0.061,
+            "daily_halts": 4
+          },
+          "5Y": {
+            "final_balance": 854.55,
+            "return_pct": -14.55,
+            "max_dd_pct": 72.4,
+            "trades": 957,
+            "win_rate_pct": 28.9,
+            "profit_factor": 0.98,
+            "expectancy_r": 0.012,
+            "daily_halts": 11
+          }
+        }
+      },
+      "best_mode_1y": "Hybrid"
+    },
+    {
+      "code": "Strat08",
+      "name": "SP2L TimePoint",
+      "symbol": "USDJPY",
+      "tf": "M15",
+      "window_label": "00:00\u201303:00 & 12:30\u201316:00",
+      "rr": "1:2.0",
+      "modes": {
+        "Original": {
+          "3M": {
+            "final_balance": 940.74,
+            "return_pct": -5.93,
+            "max_dd_pct": 12.5,
+            "trades": 33,
+            "win_rate_pct": 30.3,
+            "profit_factor": 0.86,
+            "expectancy_r": -0.091,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 896.45,
+            "return_pct": -10.36,
+            "max_dd_pct": 27.38,
+            "trades": 118,
+            "win_rate_pct": 33.1,
+            "profit_factor": 0.93,
+            "expectancy_r": -0.03,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 291.09,
+            "return_pct": -70.89,
+            "max_dd_pct": 74.35,
+            "trades": 410,
+            "win_rate_pct": 29.3,
+            "profit_factor": 0.75,
+            "expectancy_r": -0.159,
+            "daily_halts": 0
+          },
+          "5Y": {
+            "final_balance": 81.64,
+            "return_pct": -91.84,
+            "max_dd_pct": 92.81,
+            "trades": 656,
+            "win_rate_pct": 28.4,
+            "profit_factor": 0.65,
+            "expectancy_r": -0.189,
+            "daily_halts": 0
+          }
+        },
+        "Reverse": {
+          "3M": {
+            "final_balance": 1239.76,
+            "return_pct": 23.98,
+            "max_dd_pct": 8.3,
+            "trades": 34,
+            "win_rate_pct": 44.1,
+            "profit_factor": 1.58,
+            "expectancy_r": 0.324,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 918.23,
+            "return_pct": -8.18,
+            "max_dd_pct": 37.3,
+            "trades": 121,
+            "win_rate_pct": 33.9,
+            "profit_factor": 0.94,
+            "expectancy_r": -0.022,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 315.68,
+            "return_pct": -68.43,
+            "max_dd_pct": 76.83,
+            "trades": 414,
+            "win_rate_pct": 31.4,
+            "profit_factor": 0.74,
+            "expectancy_r": -0.118,
+            "daily_halts": 0
+          },
+          "5Y": {
+            "final_balance": 180.79,
+            "return_pct": -81.92,
+            "max_dd_pct": 86.86,
+            "trades": 662,
+            "win_rate_pct": 31.4,
+            "profit_factor": 0.78,
+            "expectancy_r": -0.111,
+            "daily_halts": 0
+          }
+        },
+        "Hybrid": {
+          "3M": {
+            "final_balance": 990.53,
+            "return_pct": -0.95,
+            "max_dd_pct": 12.21,
+            "trades": 55,
+            "win_rate_pct": 34.5,
+            "profit_factor": 0.98,
+            "expectancy_r": 0.029,
+            "daily_halts": 3
+          },
+          "1Y": {
+            "final_balance": 1013.59,
+            "return_pct": 1.36,
+            "max_dd_pct": 29.7,
+            "trades": 188,
+            "win_rate_pct": 34.0,
+            "profit_factor": 1.01,
+            "expectancy_r": -0.002,
+            "daily_halts": 7
+          },
+          "3Y": {
+            "final_balance": 281.32,
+            "return_pct": -71.87,
+            "max_dd_pct": 77.59,
+            "trades": 638,
+            "win_rate_pct": 30.7,
+            "profit_factor": 0.79,
+            "expectancy_r": -0.12,
+            "daily_halts": 42
+          },
+          "5Y": {
+            "final_balance": 58.32,
+            "return_pct": -94.17,
+            "max_dd_pct": 95.47,
+            "trades": 962,
+            "win_rate_pct": 29.0,
+            "profit_factor": 0.62,
+            "expectancy_r": -0.177,
+            "daily_halts": 65
+          }
+        }
+      },
+      "best_mode_1y": "Hybrid"
+    },
+    {
+      "code": "Strat09",
+      "name": "MicroMap E3 (H3/L3)",
+      "symbol": "SOLUSD",
+      "tf": "M15",
+      "window_label": "13:00\u201321:00 (24/7)",
+      "rr": "1:3.0 (HC 1:2)",
+      "modes": {
+        "Original": {
+          "3M": {
+            "final_balance": 987.95,
+            "return_pct": -1.2,
+            "max_dd_pct": 8.18,
+            "trades": 7,
+            "win_rate_pct": 42.9,
+            "profit_factor": 0.85,
+            "expectancy_r": -0.071,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 931.27,
+            "return_pct": -6.87,
+            "max_dd_pct": 13.39,
+            "trades": 27,
+            "win_rate_pct": 29.6,
+            "profit_factor": 0.81,
+            "expectancy_r": -0.111,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 1656.3,
+            "return_pct": 65.63,
+            "max_dd_pct": 16.98,
+            "trades": 86,
+            "win_rate_pct": 43.0,
+            "profit_factor": 1.43,
+            "expectancy_r": 0.32,
+            "daily_halts": 0
+          },
+          "5Y": {
+            "final_balance": 1007.58,
+            "return_pct": 0.76,
+            "max_dd_pct": 40.42,
+            "trades": 136,
+            "win_rate_pct": 33.1,
+            "profit_factor": 1.0,
+            "expectancy_r": 0.026,
+            "daily_halts": 0
+          }
+        },
+        "Reverse": {
+          "3M": {
+            "final_balance": 996.57,
+            "return_pct": -0.34,
+            "max_dd_pct": 7.34,
+            "trades": 7,
+            "win_rate_pct": 28.6,
+            "profit_factor": 0.97,
+            "expectancy_r": 0.0,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 1237.94,
+            "return_pct": 23.79,
+            "max_dd_pct": 10.48,
+            "trades": 27,
+            "win_rate_pct": 40.7,
+            "profit_factor": 1.64,
+            "expectancy_r": 0.426,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 795.9,
+            "return_pct": -20.41,
+            "max_dd_pct": 38.05,
+            "trades": 86,
+            "win_rate_pct": 26.7,
+            "profit_factor": 0.8,
+            "expectancy_r": -0.11,
+            "daily_halts": 0
+          },
+          "5Y": {
+            "final_balance": 912.48,
+            "return_pct": -8.75,
+            "max_dd_pct": 39.3,
+            "trades": 136,
+            "win_rate_pct": 31.6,
+            "profit_factor": 0.95,
+            "expectancy_r": -0.011,
+            "daily_halts": 0
+          }
+        },
+        "Hybrid": {
+          "3M": {
+            "final_balance": 1150.23,
+            "return_pct": 15.02,
+            "max_dd_pct": 5.48,
+            "trades": 13,
+            "win_rate_pct": 53.8,
+            "profit_factor": 2.38,
+            "expectancy_r": 0.728,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 1216.87,
+            "return_pct": 21.69,
+            "max_dd_pct": 6.99,
+            "trades": 48,
+            "win_rate_pct": 39.6,
+            "profit_factor": 1.43,
+            "expectancy_r": 0.414,
+            "daily_halts": 1
+          },
+          "3Y": {
+            "final_balance": 1722.34,
+            "return_pct": 72.23,
+            "max_dd_pct": 15.74,
+            "trades": 143,
+            "win_rate_pct": 37.1,
+            "profit_factor": 1.36,
+            "expectancy_r": 0.237,
+            "daily_halts": 4
+          },
+          "5Y": {
+            "final_balance": 1010.08,
+            "return_pct": 1.01,
+            "max_dd_pct": 42.56,
+            "trades": 236,
+            "win_rate_pct": 30.1,
+            "profit_factor": 1.0,
+            "expectancy_r": 0.029,
+            "daily_halts": 5
+          }
+        }
+      },
+      "best_mode_1y": "Reverse"
+    },
+    {
+      "code": "Strat10",
+      "name": "NY Close BTB",
+      "symbol": "XAUUSD",
+      "tf": "M5",
+      "window_label": "18:00\u201320:30 (flat 20:55)",
+      "rr": "1:2.0",
+      "modes": {
+        "Original": {
+          "3M": {
+            "final_balance": 1379.15,
+            "return_pct": 37.91,
+            "max_dd_pct": 15.25,
+            "trades": 42,
+            "win_rate_pct": 54.8,
+            "profit_factor": 1.89,
+            "expectancy_r": 0.392,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 1807.52,
+            "return_pct": 80.75,
+            "max_dd_pct": 15.25,
+            "trades": 152,
+            "win_rate_pct": 46.7,
+            "profit_factor": 1.48,
+            "expectancy_r": 0.21,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 976.02,
+            "return_pct": -2.4,
+            "max_dd_pct": 55.54,
+            "trades": 365,
+            "win_rate_pct": 39.7,
+            "profit_factor": 0.99,
+            "expectancy_r": 0.005,
+            "daily_halts": 0
+          },
+          "5Y": {
+            "final_balance": 1094.59,
+            "return_pct": 9.46,
+            "max_dd_pct": 55.54,
+            "trades": 556,
+            "win_rate_pct": 41.0,
+            "profit_factor": 1.02,
+            "expectancy_r": 0.014,
+            "daily_halts": 0
+          }
+        },
+        "Reverse": {
+          "3M": {
+            "final_balance": 919.4,
+            "return_pct": -8.06,
+            "max_dd_pct": 21.92,
+            "trades": 42,
+            "win_rate_pct": 33.3,
+            "profit_factor": 0.82,
+            "expectancy_r": -0.121,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 804.48,
+            "return_pct": -19.55,
+            "max_dd_pct": 42.92,
+            "trades": 158,
+            "win_rate_pct": 38.0,
+            "profit_factor": 0.89,
+            "expectancy_r": -0.069,
+            "daily_halts": 0
+          },
+          "3Y": {
+            "final_balance": 1314.71,
+            "return_pct": 31.47,
+            "max_dd_pct": 42.95,
+            "trades": 375,
+            "win_rate_pct": 42.7,
+            "profit_factor": 1.06,
+            "expectancy_r": 0.038,
+            "daily_halts": 0
+          },
+          "5Y": {
+            "final_balance": 1232.04,
+            "return_pct": 23.2,
+            "max_dd_pct": 42.95,
+            "trades": 568,
+            "win_rate_pct": 42.6,
+            "profit_factor": 1.03,
+            "expectancy_r": 0.028,
+            "daily_halts": 0
+          }
+        },
+        "Hybrid": {
+          "3M": {
+            "final_balance": 1451.23,
+            "return_pct": 45.12,
+            "max_dd_pct": 11.38,
+            "trades": 54,
+            "win_rate_pct": 53.7,
+            "profit_factor": 1.9,
+            "expectancy_r": 0.454,
+            "daily_halts": 0
+          },
+          "1Y": {
+            "final_balance": 1931.94,
+            "return_pct": 93.19,
+            "max_dd_pct": 17.32,
+            "trades": 203,
+            "win_rate_pct": 47.3,
+            "profit_factor": 1.48,
+            "expectancy_r": 0.193,
+            "daily_halts": 2
+          },
+          "3Y": {
+            "final_balance": 1030.87,
+            "return_pct": 3.09,
+            "max_dd_pct": 55.1,
+            "trades": 514,
+            "win_rate_pct": 40.3,
+            "profit_factor": 1.01,
+            "expectancy_r": 0.023,
+            "daily_halts": 2
+          },
+          "5Y": {
+            "final_balance": 1055.91,
+            "return_pct": 5.59,
+            "max_dd_pct": 58.98,
+            "trades": 773,
+            "win_rate_pct": 40.2,
+            "profit_factor": 1.01,
+            "expectancy_r": 0.011,
+            "daily_halts": 4
+          }
+        }
+      },
+      "best_mode_1y": "Hybrid"
+    }
+  ]
+}

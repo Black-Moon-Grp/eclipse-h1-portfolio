@@ -1,0 +1,1118 @@
+[
+  {
+    "uid": "U18",
+    "name": "SP2L + P-Gap H1 (HTF)",
+    "symbol": "XAUUSD",
+    "tf": "H1",
+    "mode": "Original",
+    "htf": "4h",
+    "t1_5y": {
+      "final_balance": 1518.14,
+      "max_dd_pct": 32.2,
+      "trades": 156,
+      "win_rate_pct": 34.0,
+      "profit_factor": 1.19,
+      "med_cost_r": 0.039,
+      "rejected_cost": 28
+    },
+    "t1_is": {
+      "final_balance": 1616.33,
+      "max_dd_pct": 13.47,
+      "trades": 76,
+      "win_rate_pct": 39.5,
+      "profit_factor": 1.53,
+      "med_cost_r": 0.056,
+      "rejected_cost": 27
+    },
+    "t1_oos": {
+      "final_balance": 939.25,
+      "max_dd_pct": 28.69,
+      "trades": 80,
+      "win_rate_pct": 28.7,
+      "profit_factor": 0.93,
+      "med_cost_r": 0.022,
+      "rejected_cost": 1
+    },
+    "t1_1y": {
+      "final_balance": 1225.58,
+      "max_dd_pct": 11.39,
+      "trades": 39,
+      "win_rate_pct": 38.5,
+      "profit_factor": 1.45,
+      "med_cost_r": 0.016,
+      "rejected_cost": 0
+    },
+    "t2_5y": {
+      "final_balance": 1198.54,
+      "max_dd_pct": 32.7,
+      "trades": 156,
+      "win_rate_pct": 32.1,
+      "profit_factor": 1.09,
+      "med_cost_r": 0.074,
+      "rejected_cost": 28
+    },
+    "t2_1y": {
+      "final_balance": 1220.93,
+      "max_dd_pct": 11.45,
+      "trades": 39,
+      "win_rate_pct": 38.5,
+      "profit_factor": 1.44,
+      "med_cost_r": 0.03,
+      "rejected_cost": 0
+    }
+  },
+  {
+    "uid": "U07",
+    "name": "E-Gap Reversal H1 (24h)",
+    "symbol": "XAUUSD",
+    "tf": "H1",
+    "mode": "Original",
+    "htf": "None",
+    "t1_5y": {
+      "final_balance": 1297.46,
+      "max_dd_pct": 20.42,
+      "trades": 114,
+      "win_rate_pct": 33.3,
+      "profit_factor": 1.16,
+      "med_cost_r": 0.022,
+      "rejected_cost": 2
+    },
+    "t1_is": {
+      "final_balance": 1368.37,
+      "max_dd_pct": 19.91,
+      "trades": 70,
+      "win_rate_pct": 37.1,
+      "profit_factor": 1.34,
+      "med_cost_r": 0.035,
+      "rejected_cost": 2
+    },
+    "t1_oos": {
+      "final_balance": 948.18,
+      "max_dd_pct": 17.79,
+      "trades": 44,
+      "win_rate_pct": 27.3,
+      "profit_factor": 0.91,
+      "med_cost_r": 0.012,
+      "rejected_cost": 0
+    },
+    "t1_1y": {
+      "final_balance": 1123.42,
+      "max_dd_pct": 11.16,
+      "trades": 22,
+      "win_rate_pct": 36.4,
+      "profit_factor": 1.4,
+      "med_cost_r": 0.009,
+      "rejected_cost": 0
+    },
+    "t2_5y": {
+      "final_balance": 1276.08,
+      "max_dd_pct": 20.48,
+      "trades": 114,
+      "win_rate_pct": 33.3,
+      "profit_factor": 1.15,
+      "med_cost_r": 0.042,
+      "rejected_cost": 2
+    },
+    "t2_1y": {
+      "final_balance": 1121.89,
+      "max_dd_pct": 11.15,
+      "trades": 22,
+      "win_rate_pct": 36.4,
+      "profit_factor": 1.39,
+      "med_cost_r": 0.017,
+      "rejected_cost": 0
+    }
+  },
+  {
+    "uid": "U12",
+    "name": "SP2L + P-Gap H1 (HTF)",
+    "symbol": "SOLUSD",
+    "tf": "H1",
+    "mode": "Original",
+    "htf": "1D",
+    "t1_5y": {
+      "final_balance": 1294.3,
+      "max_dd_pct": 35.77,
+      "trades": 151,
+      "win_rate_pct": 32.5,
+      "profit_factor": 1.12,
+      "med_cost_r": 0.056,
+      "rejected_cost": 197
+    },
+    "t1_is": {
+      "final_balance": 1066.51,
+      "max_dd_pct": 32.89,
+      "trades": 108,
+      "win_rate_pct": 30.6,
+      "profit_factor": 1.04,
+      "med_cost_r": 0.056,
+      "rejected_cost": 94
+    },
+    "t1_oos": {
+      "final_balance": 1213.58,
+      "max_dd_pct": 17.0,
+      "trades": 43,
+      "win_rate_pct": 37.2,
+      "profit_factor": 1.36,
+      "med_cost_r": 0.062,
+      "rejected_cost": 103
+    },
+    "t1_1y": {
+      "final_balance": 1112.08,
+      "max_dd_pct": 10.73,
+      "trades": 15,
+      "win_rate_pct": 40.0,
+      "profit_factor": 1.61,
+      "med_cost_r": 0.064,
+      "rejected_cost": 52
+    },
+    "t2_5y": {
+      "final_balance": 1026.12,
+      "max_dd_pct": 42.42,
+      "trades": 150,
+      "win_rate_pct": 30.7,
+      "profit_factor": 1.01,
+      "med_cost_r": 0.115,
+      "rejected_cost": 197
+    },
+    "t2_1y": {
+      "final_balance": 1055.76,
+      "max_dd_pct": 10.81,
+      "trades": 14,
+      "win_rate_pct": 35.7,
+      "profit_factor": 1.31,
+      "med_cost_r": 0.129,
+      "rejected_cost": 52
+    }
+  },
+  {
+    "uid": "U04",
+    "name": "Pro BTB H1 (HTF-Aligned)",
+    "symbol": "XAUUSD",
+    "tf": "H1",
+    "mode": "Original",
+    "htf": "4h",
+    "t1_5y": {
+      "final_balance": 1226.33,
+      "max_dd_pct": 31.23,
+      "trades": 226,
+      "win_rate_pct": 31.0,
+      "profit_factor": 1.08,
+      "med_cost_r": 0.03,
+      "rejected_cost": 11
+    },
+    "t1_is": {
+      "final_balance": 967.61,
+      "max_dd_pct": 31.23,
+      "trades": 142,
+      "win_rate_pct": 29.6,
+      "profit_factor": 0.98,
+      "med_cost_r": 0.037,
+      "rejected_cost": 11
+    },
+    "t1_oos": {
+      "final_balance": 1267.37,
+      "max_dd_pct": 17.52,
+      "trades": 84,
+      "win_rate_pct": 33.3,
+      "profit_factor": 1.22,
+      "med_cost_r": 0.013,
+      "rejected_cost": 0
+    },
+    "t1_1y": {
+      "final_balance": 1189.0,
+      "max_dd_pct": 16.1,
+      "trades": 43,
+      "win_rate_pct": 34.9,
+      "profit_factor": 1.3,
+      "med_cost_r": 0.01,
+      "rejected_cost": 0
+    },
+    "t2_5y": {
+      "final_balance": 1116.74,
+      "max_dd_pct": 31.68,
+      "trades": 226,
+      "win_rate_pct": 30.5,
+      "profit_factor": 1.04,
+      "med_cost_r": 0.056,
+      "rejected_cost": 11
+    },
+    "t2_1y": {
+      "final_balance": 1185.34,
+      "max_dd_pct": 16.15,
+      "trades": 43,
+      "win_rate_pct": 34.9,
+      "profit_factor": 1.3,
+      "med_cost_r": 0.019,
+      "rejected_cost": 0
+    }
+  },
+  {
+    "uid": "U03",
+    "name": "Pro BTB H1 (HTF-Aligned)",
+    "symbol": "USDJPY",
+    "tf": "H1",
+    "mode": "Original",
+    "htf": "4h",
+    "t1_5y": {
+      "final_balance": 1197.2,
+      "max_dd_pct": 41.06,
+      "trades": 237,
+      "win_rate_pct": 30.4,
+      "profit_factor": 1.04,
+      "med_cost_r": 0.039,
+      "rejected_cost": 44
+    },
+    "t1_is": {
+      "final_balance": 1791.74,
+      "max_dd_pct": 28.91,
+      "trades": 135,
+      "win_rate_pct": 35.6,
+      "profit_factor": 1.33,
+      "med_cost_r": 0.039,
+      "rejected_cost": 26
+    },
+    "t1_oos": {
+      "final_balance": 668.18,
+      "max_dd_pct": 37.28,
+      "trades": 102,
+      "win_rate_pct": 23.5,
+      "profit_factor": 0.76,
+      "med_cost_r": 0.041,
+      "rejected_cost": 18
+    },
+    "t1_1y": {
+      "final_balance": 710.64,
+      "max_dd_pct": 35.44,
+      "trades": 41,
+      "win_rate_pct": 17.1,
+      "profit_factor": 0.54,
+      "med_cost_r": 0.046,
+      "rejected_cost": 17
+    },
+    "t2_5y": {
+      "final_balance": 1004.37,
+      "max_dd_pct": 41.78,
+      "trades": 236,
+      "win_rate_pct": 29.7,
+      "profit_factor": 1.0,
+      "med_cost_r": 0.063,
+      "rejected_cost": 44
+    },
+    "t2_1y": {
+      "final_balance": 707.8,
+      "max_dd_pct": 35.46,
+      "trades": 41,
+      "win_rate_pct": 17.1,
+      "profit_factor": 0.53,
+      "med_cost_r": 0.073,
+      "rejected_cost": 17
+    }
+  },
+  {
+    "uid": "U05",
+    "name": "Pro BTB H1 (Hybrid, HTF)",
+    "symbol": "XAUUSD",
+    "tf": "H1",
+    "mode": "Hybrid",
+    "htf": "4h",
+    "t1_5y": {
+      "final_balance": 1140.93,
+      "max_dd_pct": 39.26,
+      "trades": 367,
+      "win_rate_pct": 34.6,
+      "profit_factor": 1.04,
+      "med_cost_r": 0.03,
+      "rejected_cost": 11
+    },
+    "t1_is": {
+      "final_balance": 900.79,
+      "max_dd_pct": 39.26,
+      "trades": 231,
+      "win_rate_pct": 32.9,
+      "profit_factor": 0.95,
+      "med_cost_r": 0.038,
+      "rejected_cost": 11
+    },
+    "t1_oos": {
+      "final_balance": 1266.58,
+      "max_dd_pct": 15.65,
+      "trades": 136,
+      "win_rate_pct": 37.5,
+      "profit_factor": 1.17,
+      "med_cost_r": 0.013,
+      "rejected_cost": 0
+    },
+    "t1_1y": {
+      "final_balance": 1183.49,
+      "max_dd_pct": 11.71,
+      "trades": 70,
+      "win_rate_pct": 38.6,
+      "profit_factor": 1.23,
+      "med_cost_r": 0.011,
+      "rejected_cost": 0
+    },
+    "t2_5y": {
+      "final_balance": 905.08,
+      "max_dd_pct": 43.96,
+      "trades": 368,
+      "win_rate_pct": 33.4,
+      "profit_factor": 0.97,
+      "med_cost_r": 0.057,
+      "rejected_cost": 11
+    },
+    "t2_1y": {
+      "final_balance": 1176.15,
+      "max_dd_pct": 11.89,
+      "trades": 70,
+      "win_rate_pct": 38.6,
+      "profit_factor": 1.22,
+      "med_cost_r": 0.02,
+      "rejected_cost": 0
+    }
+  },
+  {
+    "uid": "U08",
+    "name": "Pro BTB H1 (HTF-Aligned)",
+    "symbol": "BTCUSD",
+    "tf": "H1",
+    "mode": "Original",
+    "htf": "1D",
+    "t1_5y": {
+      "final_balance": 1135.55,
+      "max_dd_pct": 40.61,
+      "trades": 155,
+      "win_rate_pct": 31.0,
+      "profit_factor": 1.07,
+      "med_cost_r": 0.058,
+      "rejected_cost": 276
+    },
+    "t1_is": {
+      "final_balance": 713.85,
+      "max_dd_pct": 36.9,
+      "trades": 104,
+      "win_rate_pct": 25.0,
+      "profit_factor": 0.81,
+      "med_cost_r": 0.058,
+      "rejected_cost": 149
+    },
+    "t1_oos": {
+      "final_balance": 1590.74,
+      "max_dd_pct": 14.81,
+      "trades": 51,
+      "win_rate_pct": 43.1,
+      "profit_factor": 1.81,
+      "med_cost_r": 0.052,
+      "rejected_cost": 127
+    },
+    "t1_1y": {
+      "final_balance": 1240.08,
+      "max_dd_pct": 14.81,
+      "trades": 33,
+      "win_rate_pct": 39.4,
+      "profit_factor": 1.57,
+      "med_cost_r": 0.056,
+      "rejected_cost": 68
+    },
+    "t2_5y": {
+      "final_balance": 1076.73,
+      "max_dd_pct": 41.7,
+      "trades": 155,
+      "win_rate_pct": 31.0,
+      "profit_factor": 1.04,
+      "med_cost_r": 0.115,
+      "rejected_cost": 276
+    },
+    "t2_1y": {
+      "final_balance": 1221.54,
+      "max_dd_pct": 15.12,
+      "trades": 33,
+      "win_rate_pct": 39.4,
+      "profit_factor": 1.53,
+      "med_cost_r": 0.112,
+      "rejected_cost": 68
+    }
+  },
+  {
+    "uid": "U14",
+    "name": "MicroMap E2 H1 (Reverse)",
+    "symbol": "BTCUSD",
+    "tf": "H1",
+    "mode": "Reverse",
+    "htf": "None",
+    "t1_5y": {
+      "final_balance": 1097.6,
+      "max_dd_pct": 10.29,
+      "trades": 27,
+      "win_rate_pct": 37.0,
+      "profit_factor": 1.27,
+      "med_cost_r": 0.064,
+      "rejected_cost": 274
+    },
+    "t1_is": {
+      "final_balance": 994.96,
+      "max_dd_pct": 9.29,
+      "trades": 17,
+      "win_rate_pct": 29.4,
+      "profit_factor": 0.98,
+      "med_cost_r": 0.067,
+      "rejected_cost": 166
+    },
+    "t1_oos": {
+      "final_balance": 1103.15,
+      "max_dd_pct": 7.06,
+      "trades": 10,
+      "win_rate_pct": 50.0,
+      "profit_factor": 1.93,
+      "med_cost_r": 0.061,
+      "rejected_cost": 108
+    },
+    "t1_1y": {
+      "final_balance": 1027.75,
+      "max_dd_pct": 2.33,
+      "trades": 2,
+      "win_rate_pct": 50.0,
+      "profit_factor": 2.32,
+      "med_cost_r": 0.061,
+      "rejected_cost": 58
+    },
+    "t2_5y": {
+      "final_balance": 1042.54,
+      "max_dd_pct": 10.41,
+      "trades": 27,
+      "win_rate_pct": 37.0,
+      "profit_factor": 1.12,
+      "med_cost_r": 0.128,
+      "rejected_cost": 272
+    },
+    "t2_1y": {
+      "final_balance": 1026.5,
+      "max_dd_pct": 2.22,
+      "trades": 2,
+      "win_rate_pct": 50.0,
+      "profit_factor": 2.26,
+      "med_cost_r": 0.122,
+      "rejected_cost": 58
+    }
+  },
+  {
+    "uid": "U15",
+    "name": "MicroMap E2 H1 (HTF)",
+    "symbol": "XAUUSD",
+    "tf": "H1",
+    "mode": "Original",
+    "htf": "4h",
+    "t1_5y": {
+      "final_balance": 1057.79,
+      "max_dd_pct": 25.0,
+      "trades": 78,
+      "win_rate_pct": 34.6,
+      "profit_factor": 1.05,
+      "med_cost_r": 0.044,
+      "rejected_cost": 13
+    },
+    "t1_is": {
+      "final_balance": 1006.28,
+      "max_dd_pct": 17.69,
+      "trades": 43,
+      "win_rate_pct": 32.6,
+      "profit_factor": 1.01,
+      "med_cost_r": 0.053,
+      "rejected_cost": 12
+    },
+    "t1_oos": {
+      "final_balance": 1051.18,
+      "max_dd_pct": 25.0,
+      "trades": 35,
+      "win_rate_pct": 37.1,
+      "profit_factor": 1.1,
+      "med_cost_r": 0.028,
+      "rejected_cost": 1
+    },
+    "t1_1y": {
+      "final_balance": 856.9,
+      "max_dd_pct": 17.86,
+      "trades": 14,
+      "win_rate_pct": 21.4,
+      "profit_factor": 0.29,
+      "med_cost_r": 0.019,
+      "rejected_cost": 0
+    },
+    "t2_5y": {
+      "final_balance": 970.39,
+      "max_dd_pct": 25.21,
+      "trades": 78,
+      "win_rate_pct": 33.3,
+      "profit_factor": 0.97,
+      "med_cost_r": 0.083,
+      "rejected_cost": 13
+    },
+    "t2_1y": {
+      "final_balance": 856.23,
+      "max_dd_pct": 17.92,
+      "trades": 14,
+      "win_rate_pct": 21.4,
+      "profit_factor": 0.29,
+      "med_cost_r": 0.035,
+      "rejected_cost": 0
+    }
+  },
+  {
+    "uid": "U11",
+    "name": "SP2L + P-Gap H1 (HTF)",
+    "symbol": "ETHUSD",
+    "tf": "H1",
+    "mode": "Original",
+    "htf": "1D",
+    "t1_5y": {
+      "final_balance": 1000.9,
+      "max_dd_pct": 30.65,
+      "trades": 81,
+      "win_rate_pct": 29.6,
+      "profit_factor": 1.0,
+      "med_cost_r": 0.059,
+      "rejected_cost": 248
+    },
+    "t1_is": {
+      "final_balance": 996.73,
+      "max_dd_pct": 23.26,
+      "trades": 51,
+      "win_rate_pct": 29.4,
+      "profit_factor": 1.0,
+      "med_cost_r": 0.059,
+      "rejected_cost": 159
+    },
+    "t1_oos": {
+      "final_balance": 1004.18,
+      "max_dd_pct": 12.52,
+      "trades": 30,
+      "win_rate_pct": 30.0,
+      "profit_factor": 1.01,
+      "med_cost_r": 0.057,
+      "rejected_cost": 89
+    },
+    "t1_1y": {
+      "final_balance": 1001.4,
+      "max_dd_pct": 9.2,
+      "trades": 10,
+      "win_rate_pct": 30.0,
+      "profit_factor": 1.01,
+      "med_cost_r": 0.059,
+      "rejected_cost": 50
+    },
+    "t2_5y": {
+      "final_balance": 900.91,
+      "max_dd_pct": 36.37,
+      "trades": 82,
+      "win_rate_pct": 28.0,
+      "profit_factor": 0.91,
+      "med_cost_r": 0.118,
+      "rejected_cost": 247
+    },
+    "t2_1y": {
+      "final_balance": 997.84,
+      "max_dd_pct": 9.1,
+      "trades": 10,
+      "win_rate_pct": 30.0,
+      "profit_factor": 0.99,
+      "med_cost_r": 0.117,
+      "rejected_cost": 50
+    }
+  },
+  {
+    "uid": "U10",
+    "name": "SP2L + P-Gap H1 (HTF)",
+    "symbol": "BTCUSD",
+    "tf": "H1",
+    "mode": "Original",
+    "htf": "1D",
+    "t1_5y": {
+      "final_balance": 892.08,
+      "max_dd_pct": 32.15,
+      "trades": 46,
+      "win_rate_pct": 26.1,
+      "profit_factor": 0.83,
+      "med_cost_r": 0.062,
+      "rejected_cost": 261
+    },
+    "t1_is": {
+      "final_balance": 883.8,
+      "max_dd_pct": 22.01,
+      "trades": 33,
+      "win_rate_pct": 24.2,
+      "profit_factor": 0.76,
+      "med_cost_r": 0.062,
+      "rejected_cost": 155
+    },
+    "t1_oos": {
+      "final_balance": 1009.36,
+      "max_dd_pct": 17.71,
+      "trades": 13,
+      "win_rate_pct": 30.8,
+      "profit_factor": 1.06,
+      "med_cost_r": 0.068,
+      "rejected_cost": 106
+    },
+    "t1_1y": {
+      "final_balance": 1139.44,
+      "max_dd_pct": 7.1,
+      "trades": 7,
+      "win_rate_pct": 57.1,
+      "profit_factor": 3.37,
+      "med_cost_r": 0.068,
+      "rejected_cost": 52
+    },
+    "t2_5y": {
+      "final_balance": 880.73,
+      "max_dd_pct": 32.54,
+      "trades": 46,
+      "win_rate_pct": 26.1,
+      "profit_factor": 0.81,
+      "med_cost_r": 0.124,
+      "rejected_cost": 261
+    },
+    "t2_1y": {
+      "final_balance": 1134.87,
+      "max_dd_pct": 7.25,
+      "trades": 7,
+      "win_rate_pct": 57.1,
+      "profit_factor": 3.29,
+      "med_cost_r": 0.137,
+      "rejected_cost": 52
+    }
+  },
+  {
+    "uid": "U06",
+    "name": "E-Gap Reversal M15 (HTF)",
+    "symbol": "XAUUSD",
+    "tf": "M15",
+    "mode": "Original",
+    "htf": "None",
+    "t1_5y": {
+      "final_balance": 833.5,
+      "max_dd_pct": 42.38,
+      "trades": 181,
+      "win_rate_pct": 38.7,
+      "profit_factor": 0.89,
+      "med_cost_r": 0.033,
+      "rejected_cost": 18
+    },
+    "t1_is": {
+      "final_balance": 770.21,
+      "max_dd_pct": 26.62,
+      "trades": 96,
+      "win_rate_pct": 34.4,
+      "profit_factor": 0.75,
+      "med_cost_r": 0.049,
+      "rejected_cost": 18
+    },
+    "t1_oos": {
+      "final_balance": 1082.18,
+      "max_dd_pct": 26.74,
+      "trades": 85,
+      "win_rate_pct": 43.5,
+      "profit_factor": 1.12,
+      "med_cost_r": 0.017,
+      "rejected_cost": 0
+    },
+    "t1_1y": {
+      "final_balance": 1368.1,
+      "max_dd_pct": 11.63,
+      "trades": 52,
+      "win_rate_pct": 51.9,
+      "profit_factor": 1.87,
+      "med_cost_r": 0.014,
+      "rejected_cost": 0
+    },
+    "t2_5y": {
+      "final_balance": 792.94,
+      "max_dd_pct": 44.76,
+      "trades": 181,
+      "win_rate_pct": 38.7,
+      "profit_factor": 0.86,
+      "med_cost_r": 0.062,
+      "rejected_cost": 18
+    },
+    "t2_1y": {
+      "final_balance": 1356.65,
+      "max_dd_pct": 11.66,
+      "trades": 52,
+      "win_rate_pct": 51.9,
+      "profit_factor": 1.84,
+      "med_cost_r": 0.027,
+      "rejected_cost": 0
+    }
+  },
+  {
+    "uid": "U09",
+    "name": "Pro BTB H4 (HTF-Aligned)",
+    "symbol": "BTCUSD",
+    "tf": "H4",
+    "mode": "Original",
+    "htf": "1D",
+    "t1_5y": {
+      "final_balance": 828.08,
+      "max_dd_pct": 33.76,
+      "trades": 114,
+      "win_rate_pct": 27.2,
+      "profit_factor": 0.89,
+      "med_cost_r": 0.042,
+      "rejected_cost": 14
+    },
+    "t1_is": {
+      "final_balance": 1040.63,
+      "max_dd_pct": 31.71,
+      "trades": 69,
+      "win_rate_pct": 30.4,
+      "profit_factor": 1.04,
+      "med_cost_r": 0.039,
+      "rejected_cost": 7
+    },
+    "t1_oos": {
+      "final_balance": 795.75,
+      "max_dd_pct": 29.68,
+      "trades": 45,
+      "win_rate_pct": 22.2,
+      "profit_factor": 0.69,
+      "med_cost_r": 0.045,
+      "rejected_cost": 7
+    },
+    "t1_1y": {
+      "final_balance": 842.13,
+      "max_dd_pct": 20.07,
+      "trades": 22,
+      "win_rate_pct": 18.2,
+      "profit_factor": 0.52,
+      "med_cost_r": 0.048,
+      "rejected_cost": 2
+    },
+    "t2_5y": {
+      "final_balance": 771.39,
+      "max_dd_pct": 38.01,
+      "trades": 113,
+      "win_rate_pct": 26.5,
+      "profit_factor": 0.85,
+      "med_cost_r": 0.083,
+      "rejected_cost": 14
+    },
+    "t2_1y": {
+      "final_balance": 839.32,
+      "max_dd_pct": 20.27,
+      "trades": 22,
+      "win_rate_pct": 18.2,
+      "profit_factor": 0.51,
+      "med_cost_r": 0.095,
+      "rejected_cost": 2
+    }
+  },
+  {
+    "uid": "U17",
+    "name": "Pro BTB H4 (HTF-Aligned)",
+    "symbol": "SOLUSD",
+    "tf": "H4",
+    "mode": "Original",
+    "htf": "1D",
+    "t1_5y": {
+      "final_balance": 815.67,
+      "max_dd_pct": 42.26,
+      "trades": 141,
+      "win_rate_pct": 27.7,
+      "profit_factor": 0.9,
+      "med_cost_r": 0.026,
+      "rejected_cost": 2
+    },
+    "t1_is": {
+      "final_balance": 951.06,
+      "max_dd_pct": 23.73,
+      "trades": 90,
+      "win_rate_pct": 28.9,
+      "profit_factor": 0.96,
+      "med_cost_r": 0.022,
+      "rejected_cost": 0
+    },
+    "t1_oos": {
+      "final_balance": 889.03,
+      "max_dd_pct": 30.9,
+      "trades": 51,
+      "win_rate_pct": 27.5,
+      "profit_factor": 0.83,
+      "med_cost_r": 0.028,
+      "rejected_cost": 2
+    },
+    "t1_1y": {
+      "final_balance": 976.94,
+      "max_dd_pct": 19.99,
+      "trades": 26,
+      "win_rate_pct": 30.8,
+      "profit_factor": 0.93,
+      "med_cost_r": 0.033,
+      "rejected_cost": 2
+    },
+    "t2_5y": {
+      "final_balance": 745.58,
+      "max_dd_pct": 46.61,
+      "trades": 141,
+      "win_rate_pct": 27.0,
+      "profit_factor": 0.87,
+      "med_cost_r": 0.051,
+      "rejected_cost": 2
+    },
+    "t2_1y": {
+      "final_balance": 971.73,
+      "max_dd_pct": 20.23,
+      "trades": 26,
+      "win_rate_pct": 30.8,
+      "profit_factor": 0.91,
+      "med_cost_r": 0.065,
+      "rejected_cost": 2
+    }
+  },
+  {
+    "uid": "U13",
+    "name": "MicroMap E2 H1 (HTF)",
+    "symbol": "BTCUSD",
+    "tf": "H1",
+    "mode": "Original",
+    "htf": "1D",
+    "t1_5y": {
+      "final_balance": 811.62,
+      "max_dd_pct": 23.02,
+      "trades": 18,
+      "win_rate_pct": 22.2,
+      "profit_factor": 0.25,
+      "med_cost_r": 0.064,
+      "rejected_cost": 161
+    },
+    "t1_is": {
+      "final_balance": 838.67,
+      "max_dd_pct": 18.34,
+      "trades": 13,
+      "win_rate_pct": 23.1,
+      "profit_factor": 0.13,
+      "med_cost_r": 0.067,
+      "rejected_cost": 98
+    },
+    "t1_oos": {
+      "final_balance": 967.75,
+      "max_dd_pct": 6.46,
+      "trades": 5,
+      "win_rate_pct": 20.0,
+      "profit_factor": 0.59,
+      "med_cost_r": 0.064,
+      "rejected_cost": 63
+    },
+    "t1_1y": {
+      "final_balance": 980.0,
+      "max_dd_pct": 2.0,
+      "trades": 1,
+      "win_rate_pct": 0.0,
+      "profit_factor": 0.0,
+      "med_cost_r": 0.064,
+      "rejected_cost": 30
+    },
+    "t2_5y": {
+      "final_balance": 807.96,
+      "max_dd_pct": 23.27,
+      "trades": 18,
+      "win_rate_pct": 22.2,
+      "profit_factor": 0.23,
+      "med_cost_r": 0.129,
+      "rejected_cost": 161
+    },
+    "t2_1y": {
+      "final_balance": 980.0,
+      "max_dd_pct": 2.0,
+      "trades": 1,
+      "win_rate_pct": 0.0,
+      "profit_factor": 0.0,
+      "med_cost_r": 0.128,
+      "rejected_cost": 30
+    }
+  },
+  {
+    "uid": "U01",
+    "name": "Pro BTB H1 (HTF-Aligned)",
+    "symbol": "EURUSD",
+    "tf": "H1",
+    "mode": "Original",
+    "htf": "4h",
+    "t1_5y": {
+      "final_balance": 728.5,
+      "max_dd_pct": 49.17,
+      "trades": 163,
+      "win_rate_pct": 27.0,
+      "profit_factor": 0.85,
+      "med_cost_r": 0.055,
+      "rejected_cost": 91
+    },
+    "t1_is": {
+      "final_balance": 655.91,
+      "max_dd_pct": 39.59,
+      "trades": 101,
+      "win_rate_pct": 23.8,
+      "profit_factor": 0.72,
+      "med_cost_r": 0.053,
+      "rejected_cost": 50
+    },
+    "t1_oos": {
+      "final_balance": 1110.67,
+      "max_dd_pct": 26.73,
+      "trades": 62,
+      "win_rate_pct": 32.3,
+      "profit_factor": 1.13,
+      "med_cost_r": 0.057,
+      "rejected_cost": 41
+    },
+    "t1_1y": {
+      "final_balance": 1045.9,
+      "max_dd_pct": 18.48,
+      "trades": 28,
+      "win_rate_pct": 32.1,
+      "profit_factor": 1.11,
+      "med_cost_r": 0.062,
+      "rejected_cost": 28
+    },
+    "t2_5y": {
+      "final_balance": 663.34,
+      "max_dd_pct": 53.18,
+      "trades": 163,
+      "win_rate_pct": 26.4,
+      "profit_factor": 0.81,
+      "med_cost_r": 0.088,
+      "rejected_cost": 91
+    },
+    "t2_1y": {
+      "final_balance": 1039.4,
+      "max_dd_pct": 18.68,
+      "trades": 28,
+      "win_rate_pct": 32.1,
+      "profit_factor": 1.1,
+      "med_cost_r": 0.1,
+      "rejected_cost": 28
+    }
+  },
+  {
+    "uid": "U16",
+    "name": "Pro BTB H4 (HTF-Aligned)",
+    "symbol": "ETHUSD",
+    "tf": "H4",
+    "mode": "Original",
+    "htf": "1D",
+    "t1_5y": {
+      "final_balance": 685.14,
+      "max_dd_pct": 45.55,
+      "trades": 127,
+      "win_rate_pct": 25.2,
+      "profit_factor": 0.79,
+      "med_cost_r": 0.032,
+      "rejected_cost": 7
+    },
+    "t1_is": {
+      "final_balance": 723.1,
+      "max_dd_pct": 40.72,
+      "trades": 68,
+      "win_rate_pct": 23.5,
+      "profit_factor": 0.69,
+      "med_cost_r": 0.031,
+      "rejected_cost": 7
+    },
+    "t1_oos": {
+      "final_balance": 969.95,
+      "max_dd_pct": 21.87,
+      "trades": 59,
+      "win_rate_pct": 28.8,
+      "profit_factor": 0.96,
+      "med_cost_r": 0.034,
+      "rejected_cost": 0
+    },
+    "t1_1y": {
+      "final_balance": 961.9,
+      "max_dd_pct": 16.1,
+      "trades": 29,
+      "win_rate_pct": 27.6,
+      "profit_factor": 0.9,
+      "med_cost_r": 0.034,
+      "rejected_cost": 0
+    },
+    "t2_5y": {
+      "final_balance": 627.29,
+      "max_dd_pct": 46.51,
+      "trades": 127,
+      "win_rate_pct": 24.4,
+      "profit_factor": 0.73,
+      "med_cost_r": 0.065,
+      "rejected_cost": 7
+    },
+    "t2_1y": {
+      "final_balance": 957.19,
+      "max_dd_pct": 16.39,
+      "trades": 29,
+      "win_rate_pct": 27.6,
+      "profit_factor": 0.89,
+      "med_cost_r": 0.069,
+      "rejected_cost": 0
+    }
+  },
+  {
+    "uid": "U02",
+    "name": "Pro BTB H1 (HTF-Aligned)",
+    "symbol": "GBPUSD",
+    "tf": "H1",
+    "mode": "Original",
+    "htf": "4h",
+    "t1_5y": {
+      "final_balance": 587.03,
+      "max_dd_pct": 53.82,
+      "trades": 224,
+      "win_rate_pct": 26.3,
+      "profit_factor": 0.84,
+      "med_cost_r": 0.05,
+      "rejected_cost": 55
+    },
+    "t1_is": {
+      "final_balance": 673.66,
+      "max_dd_pct": 44.66,
+      "trades": 131,
+      "win_rate_pct": 25.2,
+      "profit_factor": 0.81,
+      "med_cost_r": 0.049,
+      "rejected_cost": 25
+    },
+    "t1_oos": {
+      "final_balance": 871.4,
+      "max_dd_pct": 30.65,
+      "trades": 93,
+      "win_rate_pct": 28.0,
+      "profit_factor": 0.9,
+      "med_cost_r": 0.052,
+      "rejected_cost": 30
+    },
+    "t1_1y": {
+      "final_balance": 813.51,
+      "max_dd_pct": 25.76,
+      "trades": 46,
+      "win_rate_pct": 23.9,
+      "profit_factor": 0.69,
+      "med_cost_r": 0.056,
+      "rejected_cost": 20
+    },
+    "t2_5y": {
+      "final_balance": 529.62,
+      "max_dd_pct": 58.0,
+      "trades": 224,
+      "win_rate_pct": 25.9,
+      "profit_factor": 0.81,
+      "med_cost_r": 0.079,
+      "rejected_cost": 55
+    },
+    "t2_1y": {
+      "final_balance": 808.09,
+      "max_dd_pct": 26.23,
+      "trades": 46,
+      "win_rate_pct": 23.9,
+      "profit_factor": 0.68,
+      "med_cost_r": 0.09,
+      "rejected_cost": 20
+    }
+  }
+]

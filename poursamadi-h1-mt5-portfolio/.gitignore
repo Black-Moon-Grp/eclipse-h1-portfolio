@@ -1,0 +1,11 @@
+# Raw market data & MT5 build artifacts
+data_raw/
+*.ex5
+*.log
+generated_ini/
+compile_logs/
+reports/
+__pycache__/
+*.pyc
+.DS_Store
+.env
